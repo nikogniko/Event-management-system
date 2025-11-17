@@ -1,0 +1,25 @@
+/* Підключаємо базові стилі Tailwind */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Додамо плавний перехід для фону, як у тебе було */
+body {
+  transition: background-color 0.3s;
+  font-family: "Inter", sans-serif;
+}
+
+/*
+  Виправляємо колір іконок в полях дати та часу
+  (для Chrome, Edge, Safari)
+*/
+
+/* Іконка календаря в полі дати */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
+
+/* Іконка годинника в полі часу */
+input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}
